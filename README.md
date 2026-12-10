@@ -134,13 +134,6 @@ The icons below are a visual index of tools and technologies I work with or am a
 
 </div>
 
-## `git log activity`
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shane19shayan17&bg_color=0d1117&color=c9d1d9&line=f15bb5&point=00d9ff&area=true&area_color=9b5de5&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph"/>
-</div>
-
-## `./contribution-snake`
 
 <div align="center">
   <picture>
