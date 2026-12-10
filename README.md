@@ -19,7 +19,7 @@
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=850&color=F15BB5&center=true&vCenter=true&width=780&lines=Robotics+%26+AI+Developer;Autonomous+Systems+%7C+ROS+2+%7C+C%2B%2B;Machine+Learning+%7C+Computer+Vision;Turning+ideas+into+intelligent+machines" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=850&color=F15BB5&center=true&vCenter=true&width=780&lines=Robotics+%26+AI+Developer;Autonomous+Systems+%7C+ROS+2+%7C+C%2B%2B;Machine+Learning;Turning+ideas+into+intelligent+machines" alt="Typing introduction" />
 
   <br/>
 
@@ -31,7 +31,7 @@
 
 ---
 
-## `whoami` — About Me
+## `who am I ?` — About Me
 
 Hi! I'm **Shayan Setayande**, a developer interested in building intelligent systems at the intersection of **robotics, autonomous vehicles, and artificial intelligence**.
 
@@ -55,7 +55,7 @@ I enjoy working close to both the software and the machine: designing algorithms
 
 </div>
 
-## `./toolbox` — Technologies & Tools
+## `Technologies & Tools`
 
 The icons below are a visual index of tools and technologies I work with or am actively exploring.
 
@@ -67,9 +67,6 @@ The icons below are a visual index of tools and technologies I work with or am a
 
 ### Robotics, AI & Scientific Computing
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow"/>
-</p>
 <p>
   <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
   <img src="https://img.shields.io/badge/MoveIt_2-6A3FA0?style=for-the-badge&logo=ros&logoColor=white" alt="MoveIt 2"/>
@@ -96,7 +93,7 @@ The icons below are a visual index of tools and technologies I work with or am a
   <img src="https://img.shields.io/badge/Embedded_Systems-101820?style=flat-square&logo=arduino&logoColor=F15BB5" alt="Embedded systems"/>
 </p>
 
-## `now --learning`
+## `now learning`
 
 - **Machine Learning & Deep Learning** — model fundamentals, training workflows, and practical applications.
 - **Robotics** — kinematics, dynamics, localization, navigation, and motion planning.
@@ -104,7 +101,7 @@ The icons below are a visual index of tools and technologies I work with or am a
 - **Rust** — ownership, memory safety, and systems programming.
 - **Computer Vision** — perception pipelines and visual understanding.
 
-## `featured --projects`
+## `featured projects`
 
 <!-- TODO: Replace these examples with real repository URLs and one-line descriptions.
      Remove any card you do not want to feature. Do not leave placeholder links in the final profile. -->
@@ -120,7 +117,7 @@ The icons below are a visual index of tools and technologies I work with or am a
 - **Robotics & ROS 2** — add a project demonstrating nodes, navigation, motion planning, or simulation.
 - **AI / Computer Vision** — add a project demonstrating a model, dataset workflow, or perception pipeline.
 
-## `git --stats`
+## `git stats`
 
 <div align="center">
 
@@ -137,7 +134,7 @@ The icons below are a visual index of tools and technologies I work with or am a
 
 </div>
 
-## `git log --activity`
+## `git log activity`
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shane19shayan17&bg_color=0d1117&color=c9d1d9&line=f15bb5&point=00d9ff&area=true&area_color=9b5de5&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph"/>
